@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Jetpack Riot",
+      "hasCanvas": true,
+      "bodyTextLen": 1845,
+      "bodyTextHash": "845a260a83423ef74c7b379f96be4721886bf1c65a1338c7125613d219532ddb",
+      "bodyTextPrefix": "ARENA SHOOTER Jetpack Riot — coins Side-view jetpack brawls. Loo",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Jetpack Riot",
+      "hasCanvas": true,
+      "bodyTextLen": 1883,
+      "bodyTextHash": "3a75ef136f4df8adcf235f262b1aa156bbff76f9dceb8e31f89550ca1749f7ef",
+      "bodyTextPrefix": "ARENA SHOOTER Jetpack Riot 0 coins Side-view jetpack brawls. Loo",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND WARNING: this looks like a game/canvas app but /workspace/public/og.jpg is missing. Games and visually rich apps must ship a custom 1200x630 share card built from the app's own art — the default og.grok.me placeholder card is not acceptable for them. You are not done: open /workspace/.grok/skills/og/SKILL.md and finish the brand-asset pass."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
